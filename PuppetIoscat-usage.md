@@ -16,23 +16,23 @@ PuppetIoscat支持IOS版本有:
 
    - 使用手机连接电脑，并打开爱思助手
 
-     ![一键越狱](http://45.62.102.147/images/一键越狱.png)
+     ![一键越狱](http://linyimin-blog.oss-cn-beijing.aliyuncs.com/cjlbtedv00000pikhrcayk6go.png)
 
    - 选择刷机越狱
 
-     ![刷机越狱](http://45.62.102.147/images/刷机越狱.png)
+     ![刷机越狱](http://linyimin-blog.oss-cn-beijing.aliyuncs.com/cjlbtf19h0001pikhpq59oc56.png)
 
      
 
    - 选择相关版本越狱
 
-     ![选择相关版本](http://45.62.102.147/images/越狱.png)
+     ![选择相关版本](http://linyimin-blog.oss-cn-beijing.aliyuncs.com/cjlbtfztb0002pikhia4i8s58.png)
 
      之后根据提示完成越狱操作。
 
    - 使用越狱后安装的Cydia安装新版的设备精灵，并查看设备ID
 
-     ![设备精灵](http://45.62.102.147/images/设备精灵.png)
+     ![设备精灵](http://linyimin-blog.oss-cn-beijing.aliyuncs.com/cjlbtgffc0003pikhkvrx20jg.png)
 
      
 
